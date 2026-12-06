@@ -1,0 +1,20 @@
+{
+  "name": "controlnet_aux",
+  "package": "controlnet_aux",
+  "version": "1.0.0",
+  "title": "مكتبة controlnet_aux — مكتبة controlnet_aux للغة APL للغة APL",
+  "description": "مكتبة controlnet_aux للغة APL. كلمات عربية للغة APL تلف حزمة controlnet_aux.",
+  "entry": "controlnet_aux_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "controlnet_aux"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "controlnet_aux"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-controlnet_aux"
+}
